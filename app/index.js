@@ -60,7 +60,7 @@ export default function Page() {
 
       <View>
         <View>
-           <Text style={styles.Curiosidade}>Você sabia? <MaterialCommunityIcons name="lightbulb-on-10" size={24} color="" /></Text>
+           <Text style={styles.Curiosidade}>Você sabia? <MaterialCommunityIcons name="lightbulb-on-10" size={37} color="" /></Text>
         
         </View>
        
@@ -93,15 +93,16 @@ const styles = StyleSheet.create({
   },
 
   logo: {
-    height: 128,
-    width: 128,
+    height: 200,
+    width: 200,
+    marginBottom: 60
   },
 
   Caixa: {
     backgroundColor: '#fffaf0ff',
     padding: 20,
-    width: '90%',
-    marginTop: '50',
+    width: '70%',
+    marginTop: '100',
     elevation: 9,
     shadowColor: "#c06f2dff",
     shadowOffset: { width: 0, height: 2 },
@@ -113,36 +114,35 @@ const styles = StyleSheet.create({
 
   TextoCaixa: {
     color: '#9c2323ff',
-    fontSize: 19,
+    fontSize: 29,
     textAlign: 'center',
     fontFamily: 'Epilogue_400Regular'
   },
   TituloCaixa: {
     color: '#9c2323ff',
-    fontSize: 35,
+    fontSize: 45,
     textAlign: 'center',
     fontFamily: 'Epilogue_500Medium'
   },
   Curiosidade: {
     color: '#9c2323ff',
-    fontSize: 28,
+    fontSize: 38,
     textAlign: 'center',
     padding: 25,
     fontFamily: 'Epilogue_700Bold',
-    marginTop: 25,
+    marginTop: 40,
   },
   Caixa2: {
     backgroundColor: '#9c2323ff',
     padding: 10,
-    marginTop: -15,
     borderRadius: 20,
-    width: '95%',
+    width: '85%',
    display: 'flex',
    alignItems: 'center'
   },
   TextoCaixa2: {
     color: '#ffffffff',
-    fontSize: 18,
+    fontSize: 28,
     textAlign: 'center',
     fontFamily: 'Epilogue_500Medium'
   },

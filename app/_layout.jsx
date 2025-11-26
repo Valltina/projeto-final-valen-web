@@ -36,8 +36,9 @@ export default function Layout() {
       tabBarActiveTintColor: '#420703ff',
       tabBarInactiveTintColor: '#e7c077ff',
       headerShown: false,
+      tabBarPosition: 'top',
       tabBarStyle: {
-        backgroundColor: '#9c2323ff',
+      backgroundColor: '#9c2323ff',
       }
     }}>
       <Tabs.Screen
