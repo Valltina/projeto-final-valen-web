@@ -73,10 +73,10 @@ export default function Layout() {
       />
 
       <Tabs.Screen
-                // O nome deve ser o nome do arquivo do seu componente Laboratório
-                name="Laboratorio"  options={{
-                    title: 'Laboratório', // Título interno (opcional)
-                    href: null, // <--- ISSO ESCONDE A ROTA DA BARRA DE NAVEGAÇÃO!
+            
+                name="Adivinha35mm"  options={{
+                    title: 'Laboratório', 
+                    href: null,
                 }}
             />
             
